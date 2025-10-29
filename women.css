@@ -1,0 +1,100 @@
+nav{
+    width: 200px;
+    height: 70px;
+    display: flex;
+    
+     
+}
+
+
+#idle{
+    margin-left: -40px;
+    margin-top: 20px;
+    font-style: oblique;
+    
+}
+@media (max-width: 800px) {
+    html{text-align: center;}
+    any-link{text-align: center;}
+
+    
+}
+.idl{
+    margin-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    color: rgb(65, 64, 64);
+}
+.navbar{
+   
+    height: 20px;
+    width: 600px;
+    display: flex;
+    margin-left: 600px;
+    justify-content: space-evenly;
+    margin-right: 0px;
+    margin-top: 10px;
+    margin-top: -59px;
+    
+}
+body{
+    margin-top: 30px;
+    
+    
+   
+}
+
+.dot{
+    color: rgb(255, 0, 43);
+    font-size: 22px;
+}
+.dott{
+    font-size: 22px;
+}
+.dot3{
+    font-size: 40px;
+    display: flex;
+}
+.w1{
+    color: rgb(255, 0, 43);;
+}
+
+.dot4{
+    background-color: black;
+    opacity: 80%;
+    font-size: 15px;
+    text-align: center;
+    color: aliceblue;
+    border-radius: 20px;
+    margin-left: 15px;
+    padding-right: 15px;
+    
+}
+.dot5{
+    margin-left: 10px;
+}
+.alam{
+    margin-left: 250px;
+    border: 5px solid white;
+    border-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
+.dot6{
+    margin-left: 700px;
+    width: 420px;
+    height: 430px;
+    
+    margin-top: -450px;
+    border-radius: 60px;
+}
+
+.linkk{ 
+    height: 70px;
+    width: 300px;
+    margin-left: -1x0px;
+   
+}
+.bake{
+    margin-left: 100px;
+}
